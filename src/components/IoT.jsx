@@ -4,13 +4,13 @@ import { motion, useInView } from 'framer-motion';
 const items = [
     {
         icon: '⚡', title: 'Footstep Electricity Generator',
-        desc: 'An IoT-based sustainable energy system that harvests kinetic energy from human footsteps and converts it into usable electrical energy — contributing to green energy innovation.',
-        tags: ['IoT', 'Embedded Systems', 'Sustainable Energy'], color: '#60A5FA'
+        desc: 'Presented at the IoT and Sensors Project Expo — an IoT-based sustainable energy system that harvests kinetic energy from human footsteps and converts it into usable electrical energy.',
+        tags: ['IoT', 'Embedded Systems', 'Sustainable Energy', 'IoT & Sensors Expo'], color: '#60A5FA'
     },
     {
-        icon: '🤖', title: 'Multi-Purpose Agriculture Robot',
-        desc: 'An IoT-enabled autonomous robotic system engineered to assist and automate agricultural operations — improving farm efficiency, reducing manual labor, and boosting productivity.',
-        tags: ['IoT', 'Robotics', 'Automation', 'Agriculture Tech'], color: '#A78BFA'
+        icon: '🤖', title: 'Multipurpose Agriculture Robot',
+        desc: 'Demonstrated at the DTI Innovation Expo — an IoT-enabled autonomous robotic system engineered to assist and automate agricultural operations, improving efficiency and reducing manual labor.',
+        tags: ['IoT', 'Robotics', 'Automation', 'DTI Innovation Expo'], color: '#A78BFA'
     },
 ];
 

@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiMail, FiZap } from 'react-icons/fi';
+import { FiMail, FiZap, FiFileText } from 'react-icons/fi';
 import NavyParticles from './ParticleCanvas';
 
-// ── JP Morgan Aspirant REMOVED, CS → CSE ──
 const roles = [
-    'Full Stack Developer',
-    'Problem Solver',
-    'CSE Student @ KL University',
+    'Software Developer',
+    'Generative AI & LLM Engineer',
+    'Backend & Distributed Systems Builder',
+    'CSE (GenAI) @ KL University',
 ];
 
 const Typewriter = () => {
@@ -17,13 +17,14 @@ const Typewriter = () => {
     const [ci, setCi] = useState(0);
 
     useEffect(() => {
-        const cur = roles[idx]; let t;
+        const cur = roles[idx];
+        let t;
         if (!del) {
             if (ci < cur.length) t = setTimeout(() => { setShown(cur.slice(0, ci + 1)); setCi(c => c + 1); }, 65);
             else t = setTimeout(() => setDel(true), 2200);
         } else {
             if (ci > 0) t = setTimeout(() => { setShown(cur.slice(0, ci - 1)); setCi(c => c - 1); }, 35);
-            else { setDel(false); setIdx(i => (i + 1) % roles.length); }
+            else t = setTimeout(() => { setDel(false); setIdx(i => (i + 1) % roles.length); }, 180);
         }
         return () => clearTimeout(t);
     }, [ci, del, idx]);
@@ -118,15 +119,18 @@ const Hero = () => {
 
                         {/* Subtext */}
                         <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.6 }}
-                            style={{ color: '#8892A4', fontSize: 'clamp(0.9rem, 1.8vw, 1.05rem)', lineHeight: 1.8, maxWidth: 460, margin: '0 auto' }}
+                            style={{ color: '#8892A4', fontSize: 'clamp(0.9rem, 1.8vw, 1.05rem)', lineHeight: 1.8, maxWidth: 520, margin: '0 auto' }}
                             className="lg:!mx-0">
-                            Engineering scalable web solutions &amp; turning complex problems into clean, efficient code.
+                            Computer Science &amp; Engineering undergraduate specialized in{' '}
+                            <span style={{ color: '#A78BFA', fontWeight: 500 }}>Generative AI for Multimodal Intelligence</span>
+                            {' '}— engineering scalable backend services, LLM &amp; Agentic AI systems, and cloud-native distributed applications.
                         </motion.p>
 
                         {/* CTAs */}
                         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.8 }}
                             className="flex flex-wrap gap-4 justify-center lg:justify-start">
                             <button onClick={() => go('#projects')} className="btn-navy"><FiZap size={15} /> View My Work</button>
+                            <a href="/Mannem_Rohith_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-outline-navy"><FiFileText size={15} /> View Resume</a>
                             <button onClick={() => go('#contact')} className="btn-outline-navy"><FiMail size={15} /> Contact Me</button>
                         </motion.div>
 
@@ -156,12 +160,12 @@ const Hero = () => {
                             <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
                                 className="glass absolute -top-4 -right-6 px-3 py-1.5 rounded-lg"
                                 style={{ border: '1px solid rgba(124,58,237,0.3)', zIndex: 10, fontSize: '0.7rem', color: '#A78BFA', fontFamily: 'Fira Code' }}>
-                                {'<FullStack />'}
+                                {'<SoftwareDev />'}
                             </motion.div>
                             <motion.div animate={{ y: [0, 10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
                                 className="glass absolute -bottom-4 -left-6 px-3 py-1.5 rounded-lg"
                                 style={{ border: '1px solid rgba(96,165,250,0.3)', zIndex: 10, fontSize: '0.7rem', color: '#60A5FA', fontFamily: 'Fira Code' }}>
-                                CGPA: 9.53 ⭐
+                                CGPA: 9.59 ⭐
                             </motion.div>
                         </div>
                     </motion.div>

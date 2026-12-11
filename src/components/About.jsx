@@ -2,10 +2,10 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
 const stats = [
-    { icon: '📊', value: '9.53', label: 'CGPA', color: '#7C3AED' },
-    { icon: '🎓', value: 'KL Univ.', label: 'University', color: '#6366F1' },
-    { icon: '💻', value: 'Full Stack', label: 'Developer', color: '#60A5FA' },
-    { icon: '🏆', value: '2x', label: 'Hackathons', color: '#A78BFA' },
+    { icon: '📊', value: '9.59 / 10', label: 'CGPA', color: '#7C3AED' },
+    { icon: '🎓', value: 'KL Univ.', label: 'B.Tech CSE (2028)', color: '#6366F1' },
+    { icon: '💻', value: 'Software Dev', label: 'Backend & AI', color: '#60A5FA' },
+    { icon: '🤖', value: 'GenAI', label: 'LLMs & Agents', color: '#A78BFA' },
 ];
 
 /* MR Monogram for About Card */
@@ -55,11 +55,11 @@ const About = () => {
                         </div>
                         <div className="glass rounded-2xl p-4 text-center w-full" style={{ border: '1px solid rgba(99,102,241,0.22)' }}>
                             <p style={{ fontFamily: 'Space Grotesk', fontWeight: 700, fontSize: '0.95rem', color: '#A78BFA' }}>Mannem Rohith</p>
-                            <p className="code" style={{ color: '#8892A4', fontSize: '0.75rem', marginTop: 4 }}>Full Stack Developer · CSE</p>
+                            <p className="code" style={{ color: '#8892A4', fontSize: '0.73rem', marginTop: 4 }}>Software Developer · CSE (GenAI)</p>
                             <div className="flex items-center justify-center gap-2 mt-3">
                                 <motion.div animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 1.8, repeat: Infinity }}
                                     style={{ width: 7, height: 7, borderRadius: '50%', background: '#34D399', boxShadow: '0 0 6px #34D399' }} />
-                                <span className="code" style={{ color: '#8892A4', fontSize: '0.68rem' }}>Open to opportunities</span>
+                                <span className="code" style={{ color: '#8892A4', fontSize: '0.68rem' }}>Open to SWE &amp; AI roles</span>
                             </div>
                         </div>
                     </motion.div>
@@ -68,15 +68,14 @@ const About = () => {
                     <motion.div className="flex-1"
                         initial={{ opacity: 0, x: 40 }} animate={iv ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.7, delay: 0.3 }}>
                         <p style={{ color: '#8892A4', lineHeight: 2, fontSize: '1rem', marginBottom: '2rem' }}>
-                            I&apos;m <span style={{ color: '#E2E8F0', fontWeight: 600 }}>Mannem Rohith</span>, a driven Full Stack Developer
-                            and 2nd-year B.Tech <span style={{ color: '#A78BFA', fontWeight: 600 }}>Computer Science &amp; Engineering</span> student
-                            at <span style={{ color: '#6366F1', fontWeight: 600 }}>KL University</span>, proudly maintaining a CGPA of{' '}
-                            <span style={{ color: '#A78BFA', fontWeight: 700 }}>9.53</span>. I specialize in building end-to-end
-                            web applications — from responsive React frontends to robust Node.js backends — while also exploring
-                            the frontiers of Machine Learning, NLP, and IoT innovation.
+                            I&apos;m <span style={{ color: '#E2E8F0', fontWeight: 600 }}>Mannem Rohith</span>, a passionate{' '}
+                            <span style={{ color: '#A78BFA', fontWeight: 600 }}>Software Developer</span> pursuing B.Tech in{' '}
+                            <span style={{ color: '#A78BFA', fontWeight: 600 }}>Computer Science and Engineering – Specialized in Generative AI for Multimodal Intelligence</span>{' '}
+                            at <span style={{ color: '#6366F1', fontWeight: 600 }}>Koneru Lakshmaiah Education Foundation (KL University)</span> (Class of 2028), maintaining a{' '}
+                            <span style={{ color: '#A78BFA', fontWeight: 700 }}>9.59/10.0 CGPA</span>.
                             <br /><br />
-                            With hands-on experience in real-world projects and active hackathon participation, I&apos;m
-                            driven by curiosity and the ambition to build impactful products at top-tier technology companies.
+                            My core interests span <span style={{ color: '#E2E8F0', fontWeight: 500 }}>Software Development, Generative AI, Large Language Models (LLMs), Agentic AI Systems, Backend Development, Cloud Computing, and Distributed Systems</span>.
+                            From architecting multi-agent orchestration pipelines with LangGraph, RAG, and pgvector to engineering microservices in Spring Boot, FastAPI, Docker, and AWS, I thrive on solving complex engineering challenges and shipping reliable, high-impact products.
                         </p>
 
                         {/* Stats */}
@@ -86,23 +85,21 @@ const About = () => {
                                     initial={{ opacity: 0, y: 20 }} animate={iv ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.5 + i * 0.1 }}
                                     style={{ borderColor: `${s.color}2A`, background: `${s.color}08` }}>
                                     <div style={{ fontSize: '1.5rem', marginBottom: 6 }}>{s.icon}</div>
-                                    <div style={{ fontFamily: 'Space Grotesk', fontWeight: 700, fontSize: '1.1rem', color: s.color }}>{s.value}</div>
+                                    <div style={{ fontFamily: 'Space Grotesk', fontWeight: 700, fontSize: '1.05rem', color: s.color }}>{s.value}</div>
                                     <div style={{ color: '#8892A4', fontSize: '0.7rem', marginTop: 3 }}>{s.label}</div>
                                 </motion.div>
                             ))}
                         </div>
 
-                        {/* Goal strip — generic, no JP Morgan */}
+                        {/* Goal strip */}
                         <motion.div initial={{ opacity: 0, y: 10 }} animate={iv ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.95 }}
                             className="glass mt-6 rounded-2xl p-4 flex items-center gap-4"
                             style={{ border: '1px solid rgba(99,102,241,0.25)', background: 'rgba(99,102,241,0.05)' }}>
                             <span style={{ fontSize: '1.5rem', flexShrink: 0 }}>🎯</span>
                             <div>
-                                <div style={{ color: '#6366F1', fontWeight: 600, fontSize: '0.82rem', marginBottom: 2, letterSpacing: '0.04em' }}>Career Goal</div>
+                                <div style={{ color: '#6366F1', fontWeight: 600, fontSize: '0.82rem', marginBottom: 2, letterSpacing: '0.04em' }}>Career Objective</div>
                                 <div style={{ color: '#8892A4', fontSize: '0.85rem', lineHeight: 1.65 }}>
-                                    Targeting <strong style={{ color: '#E2E8F0' }}>top-tier Software Engineering roles</strong> at
-                                    leading technology &amp; financial firms — armed with full-stack depth, strong CS fundamentals,
-                                    and a relentless drive to ship impactful products.
+                                    Seeking impactful <strong style={{ color: '#E2E8F0' }}>Software Engineering &amp; AI Engineering opportunities</strong> — combining strong Computer Science fundamentals, scalable backend &amp; distributed systems design, and hands-on Generative AI &amp; Cloud expertise.
                                 </div>
                             </div>
                         </motion.div>
